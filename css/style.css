@@ -1,0 +1,175 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.fixo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #0ca2e7;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.fixo h1 {
+  font-size: 24px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+main {
+  margin-top: 70px; /* dá um espaço extra */
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+/* Sticky Section */
+.sticky-section h2 {
+  position: sticky;
+  top: 60px; /* altura do header fixo */
+  background-color: #ffeb3b;
+  padding: 10px;
+  border-bottom: 2px solid #ccc;
+  z-index: 10;
+}
+
+/* Parágrafos da sticky-section */
+.sticky-section p {
+  margin: 10px 0;
+}
+
+/* Caixa comum */
+.caixa {
+  background-color: #ddd;
+  padding: 20px;
+  margin: 10px 0;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+/* Container absoluto e relativo */
+.container {
+  position: relative;
+  background-color: #f0f0f0;
+  padding: 15px;
+  border: 1px solid #ccc;
+  margin: 10px 0;
+}
+
+.caixa.absoluta {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #b3e5fc;
+}
+
+.caixa.relativa {
+  position: relative;
+  background-color: #c8e6c9;
+}
+
+/* Z-index */
+.sobreposicao {
+  position: relative;
+  height: 150px;
+}
+
+.quadrado {
+  width: 80px;
+  height: 80px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  position: absolute;
+}
+
+.vermelho { background-color: #e53935; top: 0; left: 0; z-index: 1; }
+.azul { background-color: #1e88e5; top: 30px; left: 30px; z-index: 2; }
+.verde { background-color: #43a047; top: 60px; left: 60px; z-index: 3; }
+
+/* Conteúdo longo */
+.conteudo-longo {
+  height: 600px;
+  background-color: #f4f4f4;
+  margin: 20px 0;
+  text-align: center;
+  padding-top: 20px;
+  border-radius: 5px;
+}
+
+/* Botão voltar ao topo */
+#btnTopo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 18px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: none;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: background 0.3s;
+}
+
+#btnTopo:hover {
+  background-color: #0056b3;
+}
+
+/* Links */
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Imagem principal */
+img {
+  display: block;
+  margin: 80px auto 20px; /* espaço para o header */
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Títulos */
+h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+  color: #222;
+}
+
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
